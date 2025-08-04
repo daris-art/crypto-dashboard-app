@@ -1,0 +1,35 @@
+# Fichier de configuration contenant les clés API sensibles
+# NE JAMAIS PARTAGER CE FICHIER !
+config.py
+
+# Fichiers de cache et compilés de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Dossiers d'environnement virtuel
+venv/
+env/
+.venv/
+.env/
+
+# Fichiers de base de données (si vous ne voulez pas la partager)
+*.db
+*.sqlite3
+
+# Fichiers générés par les IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Fichiers de dépendances
+pip-freeze.txt
+requirements.txt
+
+# Dossiers de distribution et de build
+dist/
+build/
+*.egg-info/
